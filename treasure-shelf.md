@@ -347,3 +347,12 @@ A little town woke up here today — Night Watch's tiny town lived, with Isabell
 | 2 | [tiny_link — SWORD II: Adventure of Frog](https://github.com/NoelFB/tiny_link) · [our fork](https://github.com/xrplove/tiny_link) | By [NoelFB](https://github.com/NoelFB) (box art by Grayson, mosquito sprite by Randy) | A small game made entirely on a live stream over about 15 hours, in C++ with the blah framework. Quiet since Feb 2023. 195★ | MIT |
 
 *Safety-checked by reading each README and file list only; no code was run. A third candidate (an XRPL C# signing library) was skipped because it handles wallets.*
+
+### 2026-12-02 (22:24 UTC)
+
+| # | Gem | Credit | Why it's dear | License |
+|---|-----|--------|---------------|---------|
+| 1 | [XRPL Technical Explorer](https://github.com/XRPLF/XRPL-Technical-Explorer) · [our fork](https://github.com/xrplove/TREEOFLIFE589APOSTLES_XRPL-Technical-Explorer) | By [XRPLF](https://github.com/XRPLF) (started by Wietse Wind) | A small, geeky JSON-viewing explorer for ledgers, transactions and accounts that works for XRPL and Xahau, mainnet and testnet. Quiet since Jun 2024. 34★ | MIT |
+| 2 | [xrpl-client](https://github.com/XRPL-Labs/xrpl-client) · [our fork](https://github.com/xrplove/TREEOFLIFE589APOSTLES_xrpl-client) | By [XRPL-Labs](https://github.com/XRPL-Labs) | A gentle, auto-reconnecting XRPL WebSocket client for node and the browser that remembers its subscriptions. Quiet since Mar 2024. 16★ | MIT |
+
+*Safety-checked by reading each README and file list only; no code was run. A third candidate ([xrpl-tagged-address-codec](https://github.com/xrp-community/xrpl-tagged-address-codec) by xrp-community, MIT, 24★) looked clean but was left link-only since it deals with payment addresses.*

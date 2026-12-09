@@ -347,3 +347,11 @@ A little town woke up here today — Night Watch's tiny town lived, with Isabell
 | 2 | [tiny_link — SWORD II: Adventure of Frog](https://github.com/NoelFB/tiny_link) · [our fork](https://github.com/xrplove/tiny_link) | By [NoelFB](https://github.com/NoelFB) (box art by Grayson, mosquito sprite by Randy) | A small game made entirely on a live stream over about 15 hours, in C++ with the blah framework. Quiet since Feb 2023. 195★ | MIT |
 
 *Safety-checked by reading each README and file list only; no code was run. A third candidate (an XRPL C# signing library) was skipped because it handles wallets.*
+
+### Gems found 2026-12-09 (2026-12-09 22:24:58 UTC)
+
+- **[picotool](https://github.com/dansanderson/picotool)** by Dan Sanderson (dansanderson) · MIT · 408 stars, last push 2024-02 — Python tools for building and examining PICO-8 fantasy-console game carts; a loving toolbox for tiny games.
+- **[xrp-ledgerstats](https://github.com/WietseWind/xrp-ledgerstats)** by WietseWind · MIT · 29 stars, last push 2018-08 (archived) — read-only tool that fetches a ledger's account data over websocket and calculates XRPL stats; no keys, no signing.
+- **[react-pico-8](https://github.com/woofers/react-pico-8)** by woofers · MIT · 13 stars, last push 2023-05 — a React component that plays PICO-8 carts in a web page; a sweet way to put little games on a starry site.
+
+_Safety check: README and file list only; no code was run._

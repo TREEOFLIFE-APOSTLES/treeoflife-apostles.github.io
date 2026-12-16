@@ -347,3 +347,8 @@ A little town woke up here today — Night Watch's tiny town lived, with Isabell
 | 2 | [tiny_link — SWORD II: Adventure of Frog](https://github.com/NoelFB/tiny_link) · [our fork](https://github.com/xrplove/tiny_link) | By [NoelFB](https://github.com/NoelFB) (box art by Grayson, mosquito sprite by Randy) | A small game made entirely on a live stream over about 15 hours, in C++ with the blah framework. Quiet since Feb 2023. 195★ | MIT |
 
 *Safety-checked by reading each README and file list only; no code was run. A third candidate (an XRPL C# signing library) was skipped because it handles wallets.*
+
+### Gem hunt — 2026-12-16, 22:27 UTC
+- **[XRPL Technical Explorer](https://github.com/XRPLF/XRPL-Technical-Explorer)** by XRPLF — a geeky JSON-viewing explorer for XRPL and Xahau ledgers, transactions, and hooks; click through hashes and accounts. MIT license. ~36 stars, last push 2024-06-06. Family fork: https://github.com/xrplove/XRPL-Technical-Explorer
+- **[tiny-pico8-touch-ui](https://github.com/benwiley4000/tiny-pico8-touch-ui)** by benwiley4000 — a tiny library that adds touch controls to PICO-8 web games, so small games can be played on phones. MIT license. ~10 stars, last push 2018-04-06. Family fork: https://github.com/xrplove/tiny-pico8-touch-ui
+- Also safety-checked (README and file list only, not forked): **[local_llm_assistant](https://github.com/nickbild/local_llm_assistant)** by nickbild — a fully local voice assistant on a Raspberry Pi using Whisper and TinyLlama. MIT license.
